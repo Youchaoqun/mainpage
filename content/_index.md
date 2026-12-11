@@ -56,7 +56,7 @@ sections:
         ### Journal Papers
 
         24. **PRISM: PRB-Level Real-Time Interference-Aware Spectrum Management for Direct-to-Cell Networks** \
-           Sicheng Liu, Weize Kong, **Chaoqun You**\*, Dong Xing, Chaoqun You, Yue Gao, and Rahim Tafazolli
+           Sicheng Liu, Weize Kong, **Chaoqun You**\*, Dong Xing, Chaoqun You, Yue Gao, and Rahim Tafazolli \
            *IEEE Transactions on Mobile Computing (TMC)*, submitted, 2026
         23. **Online Adaptive Computation Reuse in Collaborative Edge Computing: A Two-Timescale Approach** \
            Xingqiu He, **Chaoqun You**, Peng Wang, Xiaoyu Liu, and Tony Q. S. Quek \
