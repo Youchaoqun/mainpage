@@ -31,6 +31,7 @@ sections:
     content:
       title: 'News'
       text: |-
+        - **Dec 2026** — Our paper *Integrated Space-Ground Computing Networks: Capacity Limits and Throughput-Optimal Scheduling* was accepted to INFOCOM 2027.
         - **Oct 2026** — Our paper *Joint User Association and Resource Allocation for Adaptive Semantic Communication in 5G and Beyond Networks* was accepted to IEEE TMC.
         - **Jul 2026** — Our paper *Efficient Two-timescale User Grouping and Resource Allocation for LEO Satellite Networks With Uneven Traffic* was accepted to IEEE TWC.
         - **May 2026** — Our paper *Statistical QoS Provisioning for Heterogeneous Users in Hybrid RF-FSO Satellite-Aerial-Terrestrial Networks* was accepted to IEEE TCOM.
