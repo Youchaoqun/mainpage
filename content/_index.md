@@ -54,9 +54,12 @@ sections:
 
         ### Journal Papers
 
-        23. **PRISM: PRB-Level Real-Time Interference-Aware Spectrum Management for Direct-to-Cell Networks** \
+        24. **PRISM: PRB-Level Real-Time Interference-Aware Spectrum Management for Direct-to-Cell Networks** \
+           Sicheng Liu, Weize Kong, **Chaoqun You**\*, Dong Xing, Chaoqun You, Yue Gao, and Rahim Tafazolli
+           *IEEE Transactions on Mobile Computing (TMC)*, submitted, 2026
+        23. **Online Adaptive Computation Reuse in Collaborative Edge Computing: A Two-Timescale Approach** \
            Xingqiu He, **Chaoqun You**, Peng Wang, Xiaoyu Liu, and Tony Q. S. Quek \
-           *IEEE Transactions on Networking (TON)*, submitted, 2026
+           *IEEE Transactions on Networking (TON)*, submitted, 2026            
         22. **ReTiDet: Residence Time-Based Deterministic Transmission in LEO Satellite Networks** \
            Siqi Yang, Zonghui Li, **Chaoqun You**\*, Yue Gao \
            *IEEE Internet of Things Journal (IoT-J)*, major revision, 2026
@@ -67,7 +70,7 @@ sections:
            Xingqiu He, **Chaoqun You**, Yuzhi Yang, Zihan Chen, Yuhang Shen, Tony Q. S. Quek, Yue Gao \
            *IEEE Transactions on Cognitive Communications and Networking (TCCN)*, submitted, 2026
         19. **WA2HO: Weather-Attenuation-Aware Handover Mechanism for Vehicle-to-Satellite Millimeter-Wave Communications** \
-           Yun Huang, **Chaoqun You**\*, Xiaoyu Liu, Hongliang Xu, Jinxiang Chen, Yue Gao, Tafazolli Rahim \
+           Yun Huang, **Chaoqun You**\*, Xingqiu He, Xiaoyu Liu, Hongliang Xu, Jinxiang Chen, Yue Gao, Tafazolli Rahim \
            *IEEE Transactions on Mobile Computing (TMC)*, submitted, 2026
         18. **PreHO: Predictive Handover for LEO Satellite Networks** \
            Xingqiu He, Zijie Ying, **Chaoqun You**\*, Yue Gao \
