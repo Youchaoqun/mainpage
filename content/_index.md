@@ -54,7 +54,7 @@ sections:
 
         ### Journal Papers
 
-        23. **Online Adaptive Computation Reuse in Collaborative Edge Computing: A Two-Timescale Approach** \
+        23. **PRISM: PRB-Level Real-Time Interference-Aware Spectrum Management for Direct-to-Cell Networks** \
            Xingqiu He, **Chaoqun You**, Peng Wang, Xiaoyu Liu, and Tony Q. S. Quek \
            *IEEE Transactions on Networking (TON)*, submitted, 2026
         22. **ReTiDet: Residence Time-Based Deterministic Transmission in LEO Satellite Networks** \
@@ -126,6 +126,9 @@ sections:
 
         ### Conference Papers
 
+        16. **Integrated Space-Ground Computing Networks: Capacity Limits and Throughput-Optimal Scheduling** \
+           Xingqiu He, Feng Wang, **Chaoqun You**\*, Xiaoyu Liu, Jihong Park\
+           *IEEE International Conference on Computer Communications (INFOCOM)*, 2027
         15. **CASTER: A Contiguous-Aware Set Transformer Scheduler for D2C LEO Downlinks PRB Allocation** \
            Weize Kong, **Chaoqun You**\*, Sicheng Liu, Yue Gao, Rahim Tafazolli \
            *IEEE Global Communications Conference (GlobeCom)*, 2026
