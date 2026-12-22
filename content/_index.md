@@ -55,6 +55,9 @@ sections:
 
         ### Journal Papers
 
+        25. **Toward Edge-End Collaborative World Model Inference in ISAC Networks** \
+           **Chaoqun You**, Peihong Yuan, Xingqiu He, Qianfan Wang, Changyang She, Geyong Min, and Rahim Tafazolli \
+           *IEEE Communications Magzine*, submitted, 2026
         24. **PRISM: PRB-Level Real-Time Interference-Aware Spectrum Management for Direct-to-Cell Networks** \
            Sicheng Liu, Weize Kong, **Chaoqun You**\*, Dong Xing, Chaoqun You, Yue Gao, and Rahim Tafazolli \
            *IEEE Transactions on Mobile Computing (TMC)*, submitted, 2026
