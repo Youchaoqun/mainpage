@@ -202,14 +202,17 @@ sections:
         - Publication Chair, IEEE ICDCS 2022 Workshop on Block6G
         - Co-Chair, IEEE SECON 2023 Workshop on Distributed, Private, and Robust Machine Learning over Networks
         - Tutorial Chair, IEEE/CIC ICCC 2025
+        - Chair, IEEE WCNC 2027 Workshop on AgenticRAN
 
         ### Technical Program Committees
 
         - TPC Member, IEEE ICCT 2023
         - TPC Member, EuCNC & 6G Summit 2025
-        - TPC Member, IEEE VTC 2025
         - TPC Member, IEEE WF-IoT 2025
-        - TPC Member, IEEE ICC 2026
+        - TPC Member, EuCNC & 6G Summit 2026
+        - TPC Member, IEEE VTC 2026
+        - TPC Member, IEEE VTC 2027
+        - TPC Member, IEEE ICC 2027
     design:
       columns: '1'
 
