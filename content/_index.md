@@ -69,7 +69,7 @@ sections:
            *IEEE Internet of Things Journal (IoT-J)*, major revision, 2026
         21. **CRT: Collision-Tolerant Residence Time for Deterministic Transmission in LEO Satellite Networks** \
            Siqi Yang, Zonghui Li, **Chaoqun You**\*, Yue Gao \
-           *IEEE Transactions on Mobile Computing (TMC)*, submitted, 2026
+           *IEEE Transactions on Mobile Computing (TMC)*, major revision, 2026
         20. **Energy-Efficient Online Scheduling for Wireless Powered Mobile Edge Computing Networks** \
            Xingqiu He, **Chaoqun You**, Yuzhi Yang, Zihan Chen, Yuhang Shen, Tony Q. S. Quek, Yue Gao \
            *IEEE Transactions on Cognitive Communications and Networking (TCCN)*, submitted, 2026
@@ -78,7 +78,7 @@ sections:
            *IEEE Transactions on Mobile Computing (TMC)*, submitted, 2026
         18. **PreHO: Predictive Handover for LEO Satellite Networks** \
            Xingqiu He, Zijie Ying, **Chaoqun You**\*, Yue Gao \
-           *IEEE Transactions on Mobile Computing (TMC)*, major revision, 2026
+           *IEEE Transactions on Communications (TCOM)*, submitted, 2026
         17. **Video Object Recognition in Mobile Edge Networks: Local Tracking or Edge Detection?** \
            Kun Guo, Yun Shen, Xijun Wang, **Chaoqun You**, Yun Rui, Tony Q. S. Quek \
            *IEEE Transactions on Cognitive Communications and Networking (TCCN)*, major revision, 2025
